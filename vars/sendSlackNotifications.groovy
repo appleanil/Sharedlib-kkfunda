@@ -48,7 +48,7 @@ def call(String buildStatus = 'STARTED') {
     slackSend(
 
         // Specify the Slack channel where the message should appear
-        channel: '#dev-Jenkins',
+        channel: '#dev-jenkins',
 
         // Pass the notification color based on the build status
         color: colorCode,
